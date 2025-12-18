@@ -1,0 +1,224 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\saril\\Desktop\\progra4\\FarmaciaVirtual\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8EF68925-5003-488A-A918-7BB8D5F4127E}|FarmaciaVirtual\\FarmaciaVirtual.csproj|c:\\users\\saril\\desktop\\progra4\\farmaciavirtual\\farmaciavirtual\\servicios\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EF68925-5003-488A-A918-7BB8D5F4127E}|FarmaciaVirtual\\FarmaciaVirtual.csproj|solutionrelative:farmaciavirtual\\servicios\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EF68925-5003-488A-A918-7BB8D5F4127E}|FarmaciaVirtual\\FarmaciaVirtual.csproj|c:\\users\\saril\\desktop\\progra4\\farmaciavirtual\\farmaciavirtual\\facturapage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EF68925-5003-488A-A918-7BB8D5F4127E}|FarmaciaVirtual\\FarmaciaVirtual.csproj|solutionrelative:farmaciavirtual\\facturapage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EF68925-5003-488A-A918-7BB8D5F4127E}|FarmaciaVirtual\\FarmaciaVirtual.csproj|c:\\users\\saril\\desktop\\progra4\\farmaciavirtual\\farmaciavirtual\\modelos\\factura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EF68925-5003-488A-A918-7BB8D5F4127E}|FarmaciaVirtual\\FarmaciaVirtual.csproj|solutionrelative:farmaciavirtual\\modelos\\factura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EF68925-5003-488A-A918-7BB8D5F4127E}|FarmaciaVirtual\\FarmaciaVirtual.csproj|c:\\users\\saril\\desktop\\progra4\\farmaciavirtual\\farmaciavirtual\\modelos\\medicina.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EF68925-5003-488A-A918-7BB8D5F4127E}|FarmaciaVirtual\\FarmaciaVirtual.csproj|solutionrelative:farmaciavirtual\\modelos\\medicina.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EF68925-5003-488A-A918-7BB8D5F4127E}|FarmaciaVirtual\\FarmaciaVirtual.csproj|c:\\users\\saril\\desktop\\progra4\\farmaciavirtual\\farmaciavirtual\\facturapage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8EF68925-5003-488A-A918-7BB8D5F4127E}|FarmaciaVirtual\\FarmaciaVirtual.csproj|solutionrelative:farmaciavirtual\\facturapage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EF68925-5003-488A-A918-7BB8D5F4127E}|FarmaciaVirtual\\FarmaciaVirtual.csproj|c:\\users\\saril\\desktop\\progra4\\farmaciavirtual\\farmaciavirtual\\menupage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EF68925-5003-488A-A918-7BB8D5F4127E}|FarmaciaVirtual\\FarmaciaVirtual.csproj|solutionrelative:farmaciavirtual\\menupage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EF68925-5003-488A-A918-7BB8D5F4127E}|FarmaciaVirtual\\FarmaciaVirtual.csproj|c:\\users\\saril\\desktop\\progra4\\farmaciavirtual\\farmaciavirtual\\menupage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8EF68925-5003-488A-A918-7BB8D5F4127E}|FarmaciaVirtual\\FarmaciaVirtual.csproj|solutionrelative:farmaciavirtual\\menupage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EF68925-5003-488A-A918-7BB8D5F4127E}|FarmaciaVirtual\\FarmaciaVirtual.csproj|c:\\users\\saril\\desktop\\progra4\\farmaciavirtual\\farmaciavirtual\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8EF68925-5003-488A-A918-7BB8D5F4127E}|FarmaciaVirtual\\FarmaciaVirtual.csproj|solutionrelative:farmaciavirtual\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EF68925-5003-488A-A918-7BB8D5F4127E}|FarmaciaVirtual\\FarmaciaVirtual.csproj|c:\\users\\saril\\desktop\\progra4\\farmaciavirtual\\farmaciavirtual\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EF68925-5003-488A-A918-7BB8D5F4127E}|FarmaciaVirtual\\FarmaciaVirtual.csproj|solutionrelative:farmaciavirtual\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EF68925-5003-488A-A918-7BB8D5F4127E}|FarmaciaVirtual\\FarmaciaVirtual.csproj|c:\\users\\saril\\desktop\\progra4\\farmaciavirtual\\farmaciavirtual\\globalxmlns.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EF68925-5003-488A-A918-7BB8D5F4127E}|FarmaciaVirtual\\FarmaciaVirtual.csproj|solutionrelative:farmaciavirtual\\globalxmlns.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EF68925-5003-488A-A918-7BB8D5F4127E}|FarmaciaVirtual\\FarmaciaVirtual.csproj|c:\\users\\saril\\desktop\\progra4\\farmaciavirtual\\farmaciavirtual\\farmaciavirtual.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8EF68925-5003-488A-A918-7BB8D5F4127E}|FarmaciaVirtual\\FarmaciaVirtual.csproj|solutionrelative:farmaciavirtual\\farmaciavirtual.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EF68925-5003-488A-A918-7BB8D5F4127E}|FarmaciaVirtual\\FarmaciaVirtual.csproj|c:\\users\\saril\\desktop\\progra4\\farmaciavirtual\\farmaciavirtual\\modelos\\detallefactura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EF68925-5003-488A-A918-7BB8D5F4127E}|FarmaciaVirtual\\FarmaciaVirtual.csproj|solutionrelative:farmaciavirtual\\modelos\\detallefactura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 247,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DatabaseService.cs",
+              "DocumentMoniker": "C:\\Users\\saril\\Desktop\\progra4\\FarmaciaVirtual\\FarmaciaVirtual\\Servicios\\DatabaseService.cs",
+              "RelativeDocumentMoniker": "FarmaciaVirtual\\Servicios\\DatabaseService.cs",
+              "ToolTip": "C:\\Users\\saril\\Desktop\\progra4\\FarmaciaVirtual\\FarmaciaVirtual\\Servicios\\DatabaseService.cs",
+              "RelativeToolTip": "FarmaciaVirtual\\Servicios\\DatabaseService.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAlwF8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T15:43:57.104Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FacturaPage.xaml",
+              "DocumentMoniker": "C:\\Users\\saril\\Desktop\\progra4\\FarmaciaVirtual\\FarmaciaVirtual\\FacturaPage.xaml",
+              "RelativeDocumentMoniker": "FarmaciaVirtual\\FacturaPage.xaml",
+              "ToolTip": "C:\\Users\\saril\\Desktop\\progra4\\FarmaciaVirtual\\FarmaciaVirtual\\FacturaPage.xaml",
+              "RelativeToolTip": "FarmaciaVirtual\\FacturaPage.xaml",
+              "ViewState": "AgIAAFQAAAAAAAAAAAArwIAAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-18T15:47:35.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\saril\\Desktop\\progra4\\FarmaciaVirtual\\FarmaciaVirtual\\MainPage.xaml",
+              "RelativeDocumentMoniker": "FarmaciaVirtual\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\saril\\Desktop\\progra4\\FarmaciaVirtual\\FarmaciaVirtual\\MainPage.xaml",
+              "RelativeToolTip": "FarmaciaVirtual\\MainPage.xaml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-18T15:44:53.002Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Factura.cs",
+              "DocumentMoniker": "C:\\Users\\saril\\Desktop\\progra4\\FarmaciaVirtual\\FarmaciaVirtual\\Modelos\\Factura.cs",
+              "RelativeDocumentMoniker": "FarmaciaVirtual\\Modelos\\Factura.cs",
+              "ToolTip": "C:\\Users\\saril\\Desktop\\progra4\\FarmaciaVirtual\\FarmaciaVirtual\\Modelos\\Factura.cs",
+              "RelativeToolTip": "FarmaciaVirtual\\Modelos\\Factura.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T15:41:36.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MenuPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\saril\\Desktop\\progra4\\FarmaciaVirtual\\FarmaciaVirtual\\MenuPage.xaml.cs",
+              "RelativeDocumentMoniker": "FarmaciaVirtual\\MenuPage.xaml.cs",
+              "ToolTip": "C:\\Users\\saril\\Desktop\\progra4\\FarmaciaVirtual\\FarmaciaVirtual\\MenuPage.xaml.cs",
+              "RelativeToolTip": "FarmaciaVirtual\\MenuPage.xaml.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAgwGoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T15:47:05.566Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FacturaPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\saril\\Desktop\\progra4\\FarmaciaVirtual\\FarmaciaVirtual\\FacturaPage.xaml.cs",
+              "RelativeDocumentMoniker": "FarmaciaVirtual\\FacturaPage.xaml.cs",
+              "ToolTip": "C:\\Users\\saril\\Desktop\\progra4\\FarmaciaVirtual\\FarmaciaVirtual\\FacturaPage.xaml.cs",
+              "RelativeToolTip": "FarmaciaVirtual\\FacturaPage.xaml.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T15:47:58.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Medicina.cs",
+              "DocumentMoniker": "C:\\Users\\saril\\Desktop\\progra4\\FarmaciaVirtual\\FarmaciaVirtual\\Modelos\\Medicina.cs",
+              "RelativeDocumentMoniker": "FarmaciaVirtual\\Modelos\\Medicina.cs",
+              "ToolTip": "C:\\Users\\saril\\Desktop\\progra4\\FarmaciaVirtual\\FarmaciaVirtual\\Modelos\\Medicina.cs",
+              "RelativeToolTip": "FarmaciaVirtual\\Modelos\\Medicina.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T15:40:24.035Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MenuPage.xaml",
+              "DocumentMoniker": "C:\\Users\\saril\\Desktop\\progra4\\FarmaciaVirtual\\FarmaciaVirtual\\MenuPage.xaml",
+              "RelativeDocumentMoniker": "FarmaciaVirtual\\MenuPage.xaml",
+              "ToolTip": "C:\\Users\\saril\\Desktop\\progra4\\FarmaciaVirtual\\FarmaciaVirtual\\MenuPage.xaml",
+              "RelativeToolTip": "FarmaciaVirtual\\MenuPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGoAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-18T15:46:16.5Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GlobalXmlns.cs",
+              "DocumentMoniker": "C:\\Users\\saril\\Desktop\\progra4\\FarmaciaVirtual\\FarmaciaVirtual\\GlobalXmlns.cs",
+              "RelativeDocumentMoniker": "FarmaciaVirtual\\GlobalXmlns.cs",
+              "ToolTip": "C:\\Users\\saril\\Desktop\\progra4\\FarmaciaVirtual\\FarmaciaVirtual\\GlobalXmlns.cs",
+              "RelativeToolTip": "FarmaciaVirtual\\GlobalXmlns.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T15:50:17.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\saril\\Desktop\\progra4\\FarmaciaVirtual\\FarmaciaVirtual\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "FarmaciaVirtual\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\saril\\Desktop\\progra4\\FarmaciaVirtual\\FarmaciaVirtual\\MainPage.xaml.cs",
+              "RelativeToolTip": "FarmaciaVirtual\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T15:45:07.185Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DetalleFactura.cs",
+              "DocumentMoniker": "C:\\Users\\saril\\Desktop\\progra4\\FarmaciaVirtual\\FarmaciaVirtual\\Modelos\\DetalleFactura.cs",
+              "RelativeDocumentMoniker": "FarmaciaVirtual\\Modelos\\DetalleFactura.cs",
+              "ToolTip": "C:\\Users\\saril\\Desktop\\progra4\\FarmaciaVirtual\\FarmaciaVirtual\\Modelos\\DetalleFactura.cs",
+              "RelativeToolTip": "FarmaciaVirtual\\Modelos\\DetalleFactura.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T15:42:18.5Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FarmaciaVirtual",
+              "DocumentMoniker": "C:\\Users\\saril\\Desktop\\progra4\\FarmaciaVirtual\\FarmaciaVirtual\\FarmaciaVirtual.csproj",
+              "RelativeDocumentMoniker": "FarmaciaVirtual\\FarmaciaVirtual.csproj",
+              "ToolTip": "C:\\Users\\saril\\Desktop\\progra4\\FarmaciaVirtual\\FarmaciaVirtual\\FarmaciaVirtual.csproj",
+              "RelativeToolTip": "FarmaciaVirtual\\FarmaciaVirtual.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-18T15:38:40.395Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
